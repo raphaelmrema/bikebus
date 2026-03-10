@@ -36,7 +36,7 @@ ROADS_SHAPEFILE = r"D:\Users\n01621754\OneDrive - University of North Florida\De
 TRANSIT_STOPS_SHAPEFILE = r"D:\Users\n01621754\OneDrive - University of North Florida\Desktop\WSDOT RESEARCH\GIS WORKS\transit_stops.shp"
 
 # Google Maps API Configuration
-GOOGLE_API_KEY = "AIzaSyAvibv3HFylqESVmajOFA9dBpJ0O8xV-js"
+GOOGLE_API_KEY = "AIzaSyAWeDITfsIR09cbUYDuA_WxuAUE0-awk5o"
 
 # Bicycle Configuration
 BIKE_SPEED_MPH = 11  # Average bicycle speed
